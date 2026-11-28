@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:46+00:00",
+ "updated": "2026-11-28T16:52+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -744,6 +744,23 @@
    "url": "https://www.citadelsecurities.com/careers/details/quantitative-trading-intern-europe/",
    "posted": "2026-07-13",
    "active": false
+  },
+  {
+   "id": "33d712fe-87e1-49e6-ba71-1dd17d118d63",
+   "company": "Hudson River Trading",
+   "title": "Algorithm Developer Intern - Quant Research & Trading",
+   "locations": [
+    "London, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Trading",
+   "term": null,
+   "terms": [],
+   "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845",
+   "posted": "2026-07-13",
+   "active": true
   },
   {
    "id": "45121612-e5f7-499d-a2b8-403f1234f051",
