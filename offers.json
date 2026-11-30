@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:13+00:00",
+ "updated": "2026-11-30T08:24+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -2849,6 +2849,44 @@
    ],
    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8400915",
    "posted": "2026-11-19",
+   "active": true
+  },
+  {
+   "id": "e9b7ba96-1fa9-4822-a207-495549d58286",
+   "company": "Dymon Asia Capital",
+   "title": "Quantitative Research Intern - Systematic Futures",
+   "locations": [
+    "London, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Research",
+   "term": "Summer 2027",
+   "terms": [
+    "Summer 2027"
+   ],
+   "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
+   "posted": "2026-11-30",
+   "active": true
+  },
+  {
+   "id": "e84c9944-c428-4580-a943-cb580209929f",
+   "company": "Dymon Asia Capital",
+   "title": "Quantitative Engineering & Data Internship - Systematic Futures",
+   "locations": [
+    "London, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Dev",
+   "term": "Summer 2027",
+   "terms": [
+    "Summer 2027"
+   ],
+   "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201",
+   "posted": "2026-11-30",
    "active": true
   }
  ]
