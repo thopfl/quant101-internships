@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:40+00:00",
+ "updated": "2026-12-04T19:03+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -2141,7 +2141,7 @@
    ],
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/London-Greater-London/XMLNAME-2027-Quantitative-Masters-Internship-Programme---Investments---Quantitative-Investing---London_R266465",
    "posted": "2026-09-15",
-   "active": false
+   "active": true
   },
   {
    "id": "3cbfd41b-be44-45bb-b84c-00057b6fe732",
@@ -2911,7 +2911,7 @@
    ],
    "url": "https://apply.workable.com/costello-medical/j/B1F662A16C/apply",
    "posted": "2026-12-03",
-   "active": true
+   "active": false
   }
  ]
 }
