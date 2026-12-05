@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:03+00:00",
+ "updated": "2026-12-05T02:26+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -642,7 +642,7 @@
    ],
    "url": "https://www.citadel.com/careers/details/quantitative-research-engineer-phd-intern-europe/",
    "posted": "2026-07-13",
-   "active": false
+   "active": true
   },
   {
    "id": "78885859-7ae3-42cc-a2db-f5d8aff6bfc7",
@@ -2912,6 +2912,25 @@
    "url": "https://apply.workable.com/costello-medical/j/B1F662A16C/apply",
    "posted": "2026-12-03",
    "active": false
+  },
+  {
+   "id": "12c9cbe7-cfc0-4977-abc5-d1db7163857b",
+   "company": "Teza Technologies",
+   "title": "Quantitative Research Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Research",
+   "term": "Summer 2027",
+   "terms": [
+    "Summer 2027"
+   ],
+   "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true",
+   "posted": "2026-12-04",
+   "active": true
   }
  ]
 }
