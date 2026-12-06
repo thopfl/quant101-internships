@@ -1,24 +1,7 @@
 {
- "updated": "2026-12-05T21:53+00:00",
+ "updated": "2026-12-06T03:15+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
-  {
-   "id": "246a1421-484f-4ff3-bc4a-36fdd73a9268",
-   "company": "Point72",
-   "title": "Point72 Academy Investment Analyst Program for Experienced Professionals",
-   "locations": [
-    "London, UK"
-   ],
-   "countries": [
-    "UK"
-   ],
-   "kind": "Other",
-   "term": null,
-   "terms": [],
-   "url": "https://boards.greenhouse.io/point72/jobs/8500397002",
-   "posted": "2026-04-09",
-   "active": false
-  },
   {
    "id": "2175e9c1-3d96-4c91-801b-60e12681ea36",
    "company": "Superbet",
@@ -2930,6 +2913,27 @@
    ],
    "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true",
    "posted": "2026-12-04",
+   "active": true
+  },
+  {
+   "id": "033d9911-f91a-47a0-940c-f4864fa24f36",
+   "company": "Keyrock",
+   "title": "DeFi Quantitative Research Intern - Digital Assets Market Making",
+   "locations": [
+    "London, UK",
+    "Brussels, Belgium"
+   ],
+   "countries": [
+    "UK",
+    "Other Europe"
+   ],
+   "kind": "Trading",
+   "term": "Off-cycle",
+   "terms": [
+    "Spring 2027"
+   ],
+   "url": "https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true",
+   "posted": "2026-12-06",
    "active": true
   }
  ]
