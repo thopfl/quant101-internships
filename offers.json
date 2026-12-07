@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:30+00:00",
+ "updated": "2026-12-07T15:19+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -2450,7 +2450,7 @@
    ],
    "url": "https://jobs.aon.com/jobs/108017?icims=1",
    "posted": "2026-10-12",
-   "active": true
+   "active": false
   },
   {
    "id": "a4ae447e-82f6-4766-8124-560bad4f5c26",
@@ -2507,7 +2507,7 @@
    ],
    "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/Intern---Finance-Engineer_R0124269",
    "posted": "2026-10-14",
-   "active": true
+   "active": false
   },
   {
    "id": "60675f9d-44aa-4f9c-a843-a1160824d1f8",
@@ -2526,7 +2526,7 @@
    ],
    "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/Intern---Quantitative-Services_R0124311-2",
    "posted": "2026-10-14",
-   "active": true
+   "active": false
   },
   {
    "id": "02f0888c-2549-4dca-a837-b891928348ee",
