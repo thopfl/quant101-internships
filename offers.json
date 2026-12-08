@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:01+00:00",
+ "updated": "2026-12-08T18:23+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -2934,6 +2934,25 @@
    ],
    "url": "https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true",
    "posted": "2026-12-06",
+   "active": true
+  },
+  {
+   "id": "2780bdc5-7dbd-49a2-b567-98054ab7b802",
+   "company": "Arthur J. Gallagher & Co.",
+   "title": "Actuarial Intern",
+   "locations": [
+    "Leeds, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Other",
+   "term": "Summer 2027",
+   "terms": [
+    "Summer 2027"
+   ],
+   "url": "https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us",
+   "posted": "2026-12-08",
    "active": true
   }
  ]
