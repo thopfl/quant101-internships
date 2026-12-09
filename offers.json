@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:47+00:00",
+ "updated": "2026-12-09T20:57+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -1299,7 +1299,7 @@
    ],
    "url": "https://www.tower-research.com/open-positions/?gh_jid=8113986",
    "posted": "2026-08-12",
-   "active": true
+   "active": false
   },
   {
    "id": "392dd50b-b4af-4528-b142-9b17e15df06d",
@@ -2683,6 +2683,27 @@
     "Winter 2027"
    ],
    "url": "https://jobs.ashbyhq.com/keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24/application?embed=true",
+   "posted": "2026-10-29",
+   "active": true
+  },
+  {
+   "id": "6e44dae0-e538-4afa-beaf-17e7585e2c0c",
+   "company": "Keyrock",
+   "title": "Innovation Quant Developer Intern - DeFi/Corporate Development",
+   "locations": [
+    "London, UK",
+    "Brussels, Belgium"
+   ],
+   "countries": [
+    "UK",
+    "Other Europe"
+   ],
+   "kind": "Dev",
+   "term": "Off-cycle",
+   "terms": [
+    "Winter 2027"
+   ],
+   "url": "https://jobs.ashbyhq.com/keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7/application?embed=true",
    "posted": "2026-10-29",
    "active": true
   },
