@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:57+00:00",
+ "updated": "2026-12-10T10:24+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -2312,7 +2312,7 @@
    ],
    "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8859054002",
    "posted": "2026-09-30",
-   "active": true
+   "active": false
   },
   {
    "id": "307d782e-1cab-4427-88d5-99b15f53f3f7",
@@ -2974,7 +2974,7 @@
    ],
    "url": "https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us",
    "posted": "2026-12-08",
-   "active": true
+   "active": false
   }
  ]
 }
