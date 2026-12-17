@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:51+00:00",
+ "updated": "2026-12-17T13:01+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -203,7 +203,7 @@
    ],
    "url": "https://www.citadelsecurities.com/careers/details/quantitative-researcher-phd-intern-europe/",
    "posted": "2026-07-01",
-   "active": false
+   "active": true
   },
   {
    "id": "867acde4-08ae-4a84-baf0-63bb696e9e45",
@@ -243,7 +243,7 @@
    ],
    "url": "https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/",
    "posted": "2026-07-01",
-   "active": false
+   "active": true
   },
   {
    "id": "25b9a125-ee47-46ff-852e-22fb108b21d6",
