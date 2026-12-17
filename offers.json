@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:00+00:00",
+ "updated": "2026-12-17T23:37+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -3012,6 +3012,42 @@
     "Summer 2027"
    ],
    "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
+   "posted": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "72890862-8feb-41ba-958e-e09cd458a753",
+   "company": "Jain Global",
+   "title": "Commodities Quantitative Research Extern Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Research",
+   "term": null,
+   "terms": [],
+   "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684",
+   "posted": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "8cd254e1-9099-4af8-a331-a9475b7f7884",
+   "company": "Man Group",
+   "title": "Systematic Quant Researcher Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Research",
+   "term": "Off-cycle",
+   "terms": [
+    "Winter 2027"
+   ],
+   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
    "posted": "2026-12-17",
    "active": true
   }
