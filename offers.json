@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:01+00:00",
+ "updated": "2026-12-17T19:00+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -2993,6 +2993,26 @@
    ],
    "url": "https://boards.greenhouse.io/point72/jobs/8985097002",
    "posted": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "c95b3149-7f49-44fc-995a-5563b09ade60",
+   "company": "G-Research",
+   "title": "Architecture and Innovation Software Engineer Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Dev",
+   "term": "Summer 2027",
+   "terms": [
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
+   "posted": "2026-12-17",
    "active": true
   }
  ]
