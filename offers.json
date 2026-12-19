@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:42+00:00",
+ "updated": "2026-12-19T05:10+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -3049,6 +3049,25 @@
    ],
    "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
    "posted": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "b8504257-a824-45da-a2ae-72e86d3b3019",
+   "company": "Burford Capital",
+   "title": "Summer Analyst Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Other",
+   "term": "Summer 2027",
+   "terms": [
+    "Summer 2027"
+   ],
+   "url": "https://apply.workable.com/burford-capital/j/23CB1335AC/apply",
+   "posted": "2026-12-18",
    "active": true
   }
  ]
