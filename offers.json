@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:16+00:00",
+ "updated": "2026-12-24T22:53+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -3049,6 +3049,28 @@
    ],
    "url": "https://apply.workable.com/burford-capital/j/23CB1335AC/apply",
    "posted": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "0faab56f-dd55-4f60-adb7-19e64b54f097",
+   "company": "Point72",
+   "title": "Quantitative Researcher Intern",
+   "locations": [
+    "London, UK",
+    "Paris, France"
+   ],
+   "countries": [
+    "UK",
+    "France"
+   ],
+   "kind": "Research",
+   "term": "Summer 2027",
+   "terms": [
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "url": "https://boards.greenhouse.io/point72/jobs/8999284002",
+   "posted": "2026-12-24",
    "active": true
   }
  ]
