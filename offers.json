@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:14+00:00",
+ "updated": "2026-12-27T18:52+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -2937,6 +2937,25 @@
    "url": "https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us",
    "posted": "2026-12-08",
    "active": false
+  },
+  {
+   "id": "f5efc1f1-3533-4b9f-aa9b-818d5aff2407",
+   "company": "Dare",
+   "title": "Trading Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Trading",
+   "term": "Summer 2027",
+   "terms": [
+    "Summer 2027"
+   ],
+   "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
+   "posted": "2026-12-09",
+   "active": true
   },
   {
    "id": "36d570cb-0459-473f-8789-61743ea7ef06",
