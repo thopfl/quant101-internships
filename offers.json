@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:59+00:00",
+ "updated": "2026-12-29T02:57+00:00",
  "source": "SimplifyJobs/Summer2027-Internships",
  "offers": [
   {
@@ -1581,6 +1581,25 @@
    "url": "https://www.janestreet.com/join-jane-street/apply/8755768002?gh_jid=8755768002",
    "posted": "2026-08-27",
    "active": false
+  },
+  {
+   "id": "b9fcb1d7-2700-46a4-92b1-15e8b09a5eef",
+   "company": "Lendable",
+   "title": "Intern",
+   "locations": [
+    "London, UK"
+   ],
+   "countries": [
+    "UK"
+   ],
+   "kind": "Other",
+   "term": "Summer 2027",
+   "terms": [
+    "Summer 2027"
+   ],
+   "url": "https://jobs.ashbyhq.com/zable/e001dc0b-6e0f-46a7-95ba-38a3733db2f4/application?embed=true",
+   "posted": "2026-08-28",
+   "active": true
   },
   {
    "id": "ade53b06-3917-4447-9f7a-29db35b50253",
